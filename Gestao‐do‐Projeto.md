@@ -18,17 +18,28 @@ Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira
 
 ## 📂 Backlog
 - **Inicial**: 10 histórias.  
-- **Final**: 5 concluídas, 5 pendentes.  
+- **Final**: 5 concluídas, 5 pendentes.
 
-![Burndown - Sprint 1](../docs/img/[burndown.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint1.png?raw=true))
+---
+- Tela do **Burnup Sprint 1** 
 
-![Burndown - Sprint 2](../docs/img/[burndown.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint2.png?raw=true))
+![Burndown - Sprint 1](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint1.png)
 
-![Burndown - Sprint 3](../docs/img/[burndown.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint3.png?raw=true))
+- Tela do **Burnup Sprint 2** 
 
-![Burndown - Sprint 4](../docs/img/[burndown.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint4.png?raw=true))
+![Burndown - Sprint 2](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint2.png)
 
-![Quadro de Historia](../docs/img/[burndown.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/quadro-historia.png?raw=true))
+- Tela do **Burnup Sprint 3** 
+
+![Burndown - Sprint 3](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint3.png)
+
+- Tela do **Burnup Sprint 4** 
+
+![Burndown - Sprint 4](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/burnup-sprint4.png)
+
+- Tela do **Quadro de Histórias** 
+
+![Quadro de História](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/quadro-historia.png)
 
 ---
 
