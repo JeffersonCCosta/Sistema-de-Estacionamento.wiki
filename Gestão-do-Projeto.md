@@ -9,7 +9,7 @@ Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira
 ## 📊 Números do Projeto
 - Total de sprints: 4  
 - Data de kick-off: 25/07/2025  
-- Histórias planejadas: 8  
+- Histórias planejadas: 10  
 - Histórias entregues: 6  
 
 ## 📌 Transbordos de Tarefas
