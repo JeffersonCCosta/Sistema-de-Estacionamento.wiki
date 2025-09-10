@@ -14,10 +14,11 @@ Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira
 
 ## 📌 Transbordos de Tarefas
 - Algumas histórias foram replanejadas para sprints seguintes.  
-- Histórias não finalizadas: * Consultar vagas disponíveis
-* Gerar recibo
-* Relatório de movimentação diária
-* Gerenciar tarifas e tempos de permanência
+- Histórias não finalizadas:
+> * Consultar vagas disponíveis
+> * Gerar recibo
+> * Relatório de movimentação diária
+> * Gerenciar tarifas e tempos de permanência
 
 ## 📂 Backlog
 - **Inicial**: 10 histórias.  
