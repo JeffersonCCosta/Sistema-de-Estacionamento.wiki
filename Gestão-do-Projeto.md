@@ -44,5 +44,5 @@ Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira
 ---
 
 ***
-🔗 Seção Anterior: [Requisitos](./Requisitos) 
-🔗 Próxima seção: [Análise e Projeto do Software](./Análise e Projeto do Software) 
+🔗 Seção Anterior: [Requisitos](./Requisitos) <br>
+🔗 Próxima seção: [Análise e Projeto do Software](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/wiki/An%C3%A1lise-e-Projeto-do-Software) 
