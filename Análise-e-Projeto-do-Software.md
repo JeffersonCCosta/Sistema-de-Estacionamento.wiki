@@ -31,7 +31,7 @@ O sistema foi desenvolvido seguindo a arquitetura **Cliente-Servidor**.
 Diagrama de Classes
 </h3>
 <p align="center">
-  <img src="[docs/img/diagrama_arquitetural_mysql.png](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/diagrama_classes.png)" alt="Diagrama Arquitetural" width="500">
+  <img src="https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/blob/main/docs/img/diagrama_classes.png" alt="Diagrama Classes" width="500">
 </p>
 
 ## Propriedades e Princípios
