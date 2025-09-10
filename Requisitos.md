@@ -45,4 +45,4 @@
 
 ***
 🔗 Seção Anterior: [Gestão do Projeto](./Home) 
-🔗 Próxima seção: [Gestão do Projeto](./Gestão do Projeto)  
+🔗 Próxima seção: [Gestão do Projeto](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/wiki/Gest%C3%A3o-do-Projeto)  
