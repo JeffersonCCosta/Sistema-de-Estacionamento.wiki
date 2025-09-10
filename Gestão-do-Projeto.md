@@ -43,4 +43,6 @@ Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira
 
 ---
 
-🔗 Próxima seção: [Análise e Projeto do Software](./Analise-e-Projeto-do-Software)  
+***
+🔗 Seção Anterior: [Requisitos](./Requisitos) 
+🔗 Próxima seção: [Análise e Projeto do Software](./Análise e Projeto do Software) 
