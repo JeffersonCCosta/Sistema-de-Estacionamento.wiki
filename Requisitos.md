@@ -44,4 +44,5 @@
 
 
 ***
-🔗 Próxima seção: [Gestão do Projeto](./Gestao-do-Projeto)  
+🔗 Seção Anterior: [Gestão do Projeto](./Home) 
+🔗 Próxima seção: [Gestão do Projeto](./Gestão do Projeto)  
