@@ -44,3 +44,7 @@ Diagrama de Classes
 - Complexidade ciclomática: baixa (até 5 por método)  
 - Coesão: alta  
 - Acoplamento: controlado  
+
+***
+🔗 Seção Anterior: [Gestão do Projeto](./Home) 
+🔗 Próxima seção: [Conclusão](./Conclusão) 
