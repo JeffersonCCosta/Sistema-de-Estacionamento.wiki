@@ -46,5 +46,5 @@ Diagrama de Classes
 - Acoplamento: controlado  
 
 ***
-🔗 Seção Anterior: [Gestão do Projeto](./Home) 
+🔗 Seção Anterior: [Gestão do Projeto](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/wiki/Gest%C3%A3o-do-Projeto)
 🔗 Próxima seção: [Conclusão](./Conclusão) 
