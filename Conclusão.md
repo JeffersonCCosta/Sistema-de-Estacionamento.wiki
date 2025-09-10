@@ -12,5 +12,5 @@
 - Tratamento de erros e feedback na UI (mensagens flutuantes e UX de “clicar fora e fechar”).
 
 ***
-🔗 Seção Anterior: [Análise e Projeto do Software](./Análise e Projeto do Software) 
+🔗 Seção Anterior: [Análise e Projeto do Software](https://github.com/JeffersonCCosta/Sistema-de-Estacionamento/wiki/An%C3%A1lise-e-Projeto-do-Software) <br>
 🔗 Próxima seção: [Home](./Home)
