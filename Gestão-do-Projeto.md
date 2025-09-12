@@ -4,7 +4,11 @@
 Foi utilizada a metodologia ágil **Scrum**, com sprints curtas, backlog no Jira e reuniões de acompanhamento semanais.   
 
 ## 👥 Papéis da equipe
-- **Jefferson Costa** → Desenvolvedor Fullstack (Backend + Frontend), documentação e integração. 
+- **Jefferson Costa** → Desenvolvedor Fullstack (Back-end + Front-end), documentação e integração.
+- **Eduardo Braga** → Documentação e Jira
+- **Guilherme Zanzoti** → Desenvolvedor Front-end
+- **Eduardo Ferreira** → Desenvolvedor Back-end
+- **Caio Canedo** → Documentação e Jira
 
 ## 📊 Números do Projeto
 - Total de sprints: 4  
